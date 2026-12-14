@@ -1,0 +1,11 @@
+[package]
+name = "vino"
+description = "Vino protocol modules, built against the kernel shim"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+kernel = { path = "../kernel" }
+rayon = "1"
+xxhash-rust = { version = "0.8", features = ["xxh3"] }

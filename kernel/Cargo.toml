@@ -1,0 +1,15 @@
+[package]
+name = "kernel"
+description = "Userspace stand-in for the parts of the Linux kernel Rust API that Vino uses"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+aes = "0.8"
+cmac = "0.7"
+hmac = "0.12"
+sha2 = "0.10"
+num-bigint = "0.4"
+xxhash-rust = { version = "0.8", features = ["xxh64"] }
+nusb = "0.2"

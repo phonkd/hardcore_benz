@@ -1,0 +1,12 @@
+[package]
+name = "hardcore_benz"
+description = "Userspace video driver daemon for USB docks"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+kernel = { path = "../kernel" }
+vino = { path = "../vino" }
+libc = "0.2"
+signal-hook = "0.3"

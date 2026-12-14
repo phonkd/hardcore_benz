@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["kernel", "vino", "hardcore_benz"]
+
+[workspace.package]
+edition = "2021"
+license = "GPL-2.0-only"
+version = "0.1.0"
+
+[profile.release]
+debug = 1
+lto = "thin"
+codegen-units = 4
